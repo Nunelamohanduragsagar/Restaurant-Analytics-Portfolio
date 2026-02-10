@@ -1,0 +1,9 @@
+# Ignore system files
+__pycache__/
+*.DS_Store
+
+# Ignore massive data (Optional: for now, keep your CSVs so recruiters can run your code)
+# *.csv 
+
+# Ignore sensitive info (if you had passwords)
+.env

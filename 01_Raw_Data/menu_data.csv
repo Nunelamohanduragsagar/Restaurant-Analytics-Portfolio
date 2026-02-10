@@ -1,0 +1,11 @@
+Item_ID,Item_Name,Category,Price,Cost
+101,Truffle Burger,Main,18.0,6.0
+102,Cheese Pizza,Main,12.0,3.5
+103,Soda,Drink,3.0,0.2
+104,Lobster Mac,Main,28.0,20.0
+105,Caesar Salad,Side,9.0,3.0
+106,Fries,Side,5.0,1.0
+107,Steak,Main,35.0,18.0
+108,Ice Cream,Dessert,6.0,2.0
+109,Wine Glass,Drink,10.0,3.0
+110,Soup,Side,7.0,2.0

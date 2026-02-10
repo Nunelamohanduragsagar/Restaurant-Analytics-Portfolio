@@ -1,0 +1,11 @@
+Item_Name,Category,Total_Orders,Units_Sold,Total_Revenue,Total_Profit,Avg_Rating
+Truffle Burger,Main,857,1013,18234.0,12156.0,4.2
+Cheese Pizza,Main,695,803,9636.0,6825.5,4.2
+Wine Glass,Drink,705,803,8030.0,5621.0,4.1
+Steak,Main,256,293,10255.0,4981.0,4.2
+Fries,Side,1003,1139,5695.0,4556.0,4.2
+Soda,Drink,1315,1522,4566.0,4261.6,4.2
+Caesar Salad,Side,540,626,5634.0,3756.0,4.1
+Ice Cream,Dessert,474,559,3354.0,2236.0,4.1
+Soup,Side,338,389,2723.0,1945.0,4.1
+Lobster Mac,Main,153,177,4956.0,1416.0,4.1
